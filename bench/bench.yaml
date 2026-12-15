@@ -1,0 +1,12 @@
+providers:
+  mock:
+    base_url: http://127.0.0.1:9001/v1
+    prices: {mock-model: [0.15, 0.60]}
+routes:
+  bench:
+    - {provider: mock, model: mock-model}
+keys:
+  sk-bench:
+    name: bench
+    rate_per_min: 10000000
+    burst: 1000000
